@@ -1,0 +1,106 @@
+.admin-products-container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.product-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    align-items: flex-start;
+}
+
+.product-form input,
+.product-form textarea,
+.product-form select {
+    flex: 1 1 200px;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.product-form button {
+    background: #222;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem;
+    cursor: pointer;
+}
+
+.product-form button:hover {
+    background: #444;
+}
+
+.cancel-btn {
+    background: #aaa;
+}
+
+.preview-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.divider {
+    margin: 2rem 0;
+    border: 0;
+    height: 1px;
+    background: #ddd;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.2rem;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.product-card .info {
+    padding: 0.8rem;
+}
+
+.product-card .actions {
+    display: flex;
+    justify-content: space-around;
+    padding: 0.5rem;
+}
+
+.product-card button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.product-card button:hover {
+    text-decoration: underline;
+}
+
+.product-card .delete {
+    color: #c0392b;
+}
+
+@media (max-width: 600px) {
+    .product-form {
+        flex-direction: column;
+    }
+}

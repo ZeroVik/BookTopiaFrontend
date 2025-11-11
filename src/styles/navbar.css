@@ -1,0 +1,161 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 10px 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* --- Left Logo --- */
+.navbar-logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* --- Center Links --- */
+.navbar-center {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-link,
+.nav-btn-link {
+    background: none;
+    border: none;
+    font: inherit;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-btn-link:hover {
+    color: #000000;
+}
+
+/* --- Right Side --- */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s;
+}
+
+.icon-btn:hover {
+    color: #ff7a00;
+}
+
+/* --- Profile --- */
+.profile-wrapper {
+    position: relative;
+}
+
+.profile-dropdown {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    width: 180px;
+    z-index: 100;
+}
+
+.profile-btn {
+    width: 100%;
+    background: #ff7a00;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px;
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.profile-btn.logout {
+    background: #e04f4f;
+}
+
+.profile-link {
+    display: block;
+    color: #444;
+    text-decoration: none;
+    padding: 6px 0;
+}
+
+.register-hint {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.register-link {
+    color: #ff7a00;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* --- Hamburger --- */
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #444;
+}
+
+.admin-link {
+    color: #444;
+    font-weight: 600;
+}
+
+.admin-link:hover {
+    color: #ff7a00;
+}
+
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .navbar-center {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: white;
+        gap: 15px;
+        padding: 20px 0;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        display: none;
+    }
+
+    .navbar-center.open {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
